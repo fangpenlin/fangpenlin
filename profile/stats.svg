@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Fang-Pen Lin&#39;s GitHub Stats, Rank: S</title>
-        <desc id="descId">Total Stars Earned: 4341, Total Commits  (last year) : 1827, Total PRs: 749, Total Issues: 180, Contributed to (last year): 26</desc>
+        <desc id="descId">Total Stars Earned: 4341, Total Commits  (last year) : 1915, Total PRs: 761, Total Issues: 180, Contributed to (last year): 26</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 1.6766806362510736;
+        stroke-dashoffset: 1.6191517826789428;
       }
     }
   
@@ -184,7 +184,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >1.8k</text>
+      >1.9k</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >749</text>
+      >761</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
